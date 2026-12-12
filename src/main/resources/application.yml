@@ -1,0 +1,19 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: redis-lab
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      timeout: 2s
+      connect-timeout: 2s
+  jackson:
+    serialization:
+      indent-output: true
+
+logging:
+  level:
+    org.springframework.data.redis.listener: INFO

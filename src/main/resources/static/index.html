@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Redis Lab</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="top">
+    <div class="brand">
+        <span class="mark" aria-hidden="true">R</span>
+        <div>
+            <h1>Redis Lab</h1>
+            <p>Spring Boot calls Redis. Each button shows the command it ran.</p>
+        </div>
+    </div>
+    <p id="health" class="health">Checking Redis…</p>
+</header>
+<p id="banner" class="banner" hidden></p>
+<main>
+    <nav id="lessons" aria-label="Lessons"></nav>
+    <section id="workspace" aria-live="polite"></section>
+    <aside id="keys" aria-label="Keys in Redis">
+        <div class="keys-head">
+            <h2>Keys</h2>
+            <button type="button" id="refresh-keys">Refresh</button>
+        </div>
+        <p class="hint">Keys this lab created. Click one to run TYPE and TTL.</p>
+        <ul id="key-list"></ul>
+        <button type="button" id="flush" class="danger">Clear lab keys</button>
+    </aside>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
